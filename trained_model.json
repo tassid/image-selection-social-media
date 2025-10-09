@@ -1,0 +1,36 @@
+{
+  "weights": {
+    "technical_quality": 0.13778349981685206,
+    "yolo_detection": 0.2916747110669221,
+    "composition": 0.10745406134332595,
+    "wide_angle": 0.30988417585290673,
+    "resolution": 0.11398620531417292,
+    "social_media": 0.039217346605820234
+  },
+  "feature_importance": {
+    "technical_score": 0.7125282364861737,
+    "yolo_score": -1.508355265909056,
+    "composition_score": 0.5556837570101609,
+    "wide_angle_score": 1.6025229844570774,
+    "resolution_score": 0.5894638324924075,
+    "social_media_score": 0.20280706219435432,
+    "aspect_ratio": -0.3426918847697302,
+    "num_detections": -0.15017185382506026,
+    "has_person": -0.39636962686194155,
+    "has_ladder": 0.0,
+    "has_truck": 0.2992693400560586
+  },
+  "feature_names": [
+    "technical_score",
+    "yolo_score",
+    "composition_score",
+    "wide_angle_score",
+    "resolution_score",
+    "social_media_score",
+    "aspect_ratio",
+    "num_detections",
+    "has_person",
+    "has_ladder",
+    "has_truck"
+  ]
+}
